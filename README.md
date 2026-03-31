@@ -1,5 +1,7 @@
 # PicoClaw Family Bot — WhatsApp + Google Calendar
 
+See the Medium Article detailing installation: [Medium.com](https://medium.com/@gustavo.chanchien/a-budget-picoclaw-whatsapp-bot-to-manage-my-family-calendar-40d5b5e83e99)
+
 A WhatsApp family assistant that manages your shared Google Calendar. Lives in a dedicated group chat where family members drop event details — flights, appointments, travel plans — and the bot adds them to the calendar immediately. Runs on Google Cloud's free tier for under $1/month.
 
 ## What It Does
