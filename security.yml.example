@@ -1,0 +1,21 @@
+channels:
+  telegram: {}
+  qq: {}
+  matrix: {}
+  line: {}
+  onebot: {}
+  wecom: {}
+  weixin: {}
+  pico: {}
+model_list:
+  gemini-3.1-flash-lite-preview:0:
+    api_keys:
+      - YOUR_GEMINI_API_KEY_HERE
+web:
+  brave: {}
+  tavily: {}
+  perplexity: {}
+  glm_search: {}
+  baidu_search: {}
+skills:
+  clawhub: {}

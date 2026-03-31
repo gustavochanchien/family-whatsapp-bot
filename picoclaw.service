@@ -1,0 +1,14 @@
+[Unit]
+Description=PicoClaw Family Bot
+After=network.target
+
+[Service]
+ExecStart=/home/YOUR_USER/picoclaw-native gateway
+User=YOUR_USER
+Restart=always
+RestartSec=5
+WorkingDirectory=/home/YOUR_USER
+Environment=HOME=/home/YOUR_USER
+
+[Install]
+WantedBy=multi-user.target

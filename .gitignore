@@ -1,0 +1,6 @@
+.env
+lid_whitelist.json
+.venv/
+node_modules/
+MEDIUM.md
+chathistory.txt
